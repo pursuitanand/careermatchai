@@ -1,0 +1,20 @@
+node_modules/
+dist/
+build/
+.next/
+out/
+.env
+.env.local
+*.log
+.DS_Store
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Live "database" — mutated by the running app (real uploaded resumes,
+# pasted job descriptions, etc). Only data/seed/*.json (fictional demo
+# data) is committed; scripts/seed-data.js copies it into place.
+data/*.json
+!data/seed/*.json
+
+.turbo/
+coverage/

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="80" viewBox="0 0 460 80" role="img" aria-label="CareerMatchAI logo">
+  <rect x="8" y="10" width="60" height="60" rx="15" fill="#5B8DFF"/>
+  <path d="M38 24 L42.5 33.5 L52 38 L42.5 42.5 L38 52 L33.5 42.5 L24 38 L33.5 33.5 Z" fill="#0B1220"/>
+  <text x="86" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#F1F5F9">Career<tspan fill="#F1F5F9">Match</tspan><tspan fill="#5B8DFF">AI</tspan></text>
+</svg>

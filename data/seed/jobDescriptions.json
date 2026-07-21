@@ -1,0 +1,13 @@
+[
+  {
+    "id": "33333333-3333-4333-8333-333333333333",
+    "userId": "11111111-1111-4111-8111-111111111111",
+    "title": "Senior Frontend Engineer",
+    "company": "Acme Corp",
+    "rawText": "We're looking for a Senior Frontend Engineer to join our platform team. You'll own key parts of our React/Next.js application, collaborate with design and backend teams, and help scale our GraphQL API layer. Requirements: 5+ years with React, strong TypeScript skills, experience with GraphQL, familiarity with Kubernetes-based deployments and CI/CD pipelines, and excellent stakeholder management skills.",
+    "extractedSkills": [],
+    "lastMatch": null,
+    "createdAt": "2026-01-03T00:00:00.000Z",
+    "updatedAt": "2026-01-03T00:00:00.000Z"
+  }
+]

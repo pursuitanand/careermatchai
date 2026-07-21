@@ -1,0 +1,18 @@
+[
+  {
+    "id": "44444444-4444-4444-8444-444444444444",
+    "name": "Kubernetes",
+    "category": "DevOps",
+    "learningResources": [
+      { "title": "Kubernetes Basics", "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/", "provider": "kubernetes.io" }
+    ]
+  },
+  {
+    "id": "55555555-5555-4555-8555-555555555555",
+    "name": "GraphQL",
+    "category": "API Design",
+    "learningResources": [
+      { "title": "GraphQL Official Docs", "url": "https://graphql.org/learn/", "provider": "graphql.org" }
+    ]
+  }
+]
